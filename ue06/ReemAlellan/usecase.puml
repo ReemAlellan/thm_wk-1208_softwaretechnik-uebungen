@@ -1,0 +1,41 @@
+@startuml
+title Use-Case-Diagramm — Terminplaner für die THM
+
+left to right direction
+
+actor "Studierender" as Stud
+actor "Lehrender" as Leh
+actor "Sekretariat" as Sek
+actor "Anmeldedienst\n(Rechenzentrum)" as Anm
+
+rectangle "Terminplaner" {
+  usecase "Sprechstunde anlegen" as UC_Anlegen
+  usecase "Sprechstunde absagen" as UC_Absagen
+  usecase "Zeitfenster buchen" as UC_Buchen
+  usecase "Buchung stornieren" as UC_Stornieren
+  usecase "Auf Warteliste setzen" as UC_Warteliste
+  usecase "Anmelden" as UC_Anmelden
+  usecase "Buchung als iCal herunterladen" as UC_iCal
+  usecase "Benachrichtigungen" as UC_Benachrichtigung
+}
+
+Stud --> UC_Buchen
+Stud --> UC_Stornieren
+Stud --> UC_iCal
+
+Leh --> UC_Anlegen
+Leh --> UC_Absagen
+
+Sek --> UC_Anlegen
+
+UC_Buchen ..> UC_Anmelden : <<include>>
+UC_Stornieren ..> UC_Anmelden : <<include>>
+UC_Anlegen ..> UC_Anmelden : <<include>>
+UC_Absagen ..> UC_Anmelden : <<include>>
+UC_Benachrichtigung ..> UC_Stornieren : <<include>>
+UC_Benachrichtigung ..> UC_Absagen : <<include>>
+
+UC_Warteliste ..> UC_Buchen : <<extend>>
+
+UC_Anmelden -- Anm
+@enduml
