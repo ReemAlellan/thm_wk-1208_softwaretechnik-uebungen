@@ -1,10 +1,5 @@
 # Von Hand und mit dem Agenten — Terminplaner für die THM
 
-<!-- Aufgaben 1 bis 4 des Übungsblatts und „Vor der nächsten Vorlesung“.
-     Ersetzen Sie jedes „…“ durch Ihre Angabe und fügen Sie so viele
-     Zeilen hinzu, wie Sie benötigen. Löschen Sie die Kommentare, sobald
-     Sie fertig sind. -->
-
 ## Aufgabe 1 — Use-Case-Diagramm
 
 - Im Diagramm des Agenten fehlt der Use-Case "Benachrichtigungen". In der Beschreibung  steht dass beim Absagen alle Gebuchten und beim Stornieren die Lerhperson benachrichtigt werden.in meiner Skizze ist er mit <<include>> von "Sprechstunden absagen" und "Buchung stornieren" aus drin. 
@@ -20,9 +15,6 @@
 **Die Änderung um die Warteliste:** Der Agent hat sich genau an den Auftrag gehalten und keine unnötige Dinge am restlichen Ablauf verändert. Die neue Verzweigung für die Warteliste ist korrekt eingefügt: Sobald ein Zeitfenster vergeben ist, wird gefragt ob man die Warteliste möhte. Nimmt man an, wird man eingetragen und der weg endet in einem Endknoten.
 
 ## Aufgabe 3 — Klassendiagramm
-
-<!-- Schritte 4 und 7: Zahl der Verstöße je Art, ohne und mit Ihren
-     Regeln. -->
 
 | Verstoß | ohne Regeln | mit Regeln |
 |---|---|---|
@@ -43,9 +35,6 @@
 - **Komposition richtig setzen:** Verwende eine Komposition (ausgefüllte Raute), wenn ein Teil fest zu einem Ganzen gehört und beim Löschen des Ganzen ebenfalls gelöscht wird.
 
 ## Aufgabe 4 — Zustandsdiagramm
-
-<!-- Schritt 5: jede Abweichung, welche der Agent gemeldet hat, mit Ihrem
-     Urteil (berechtigt / nicht berechtigt) und einem Satz Begründung. -->
 
 | Abweichung laut Agent | Urteil | Begründung |
 | Verfallen gilt auch für "gebucht"| Berechtigt | Der Pfeil ging vom ganzen Kasten los und galt fälchlicherweise auch für gebuchte Zeitfenster. |
