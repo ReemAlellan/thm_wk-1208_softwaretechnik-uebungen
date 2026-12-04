@@ -37,6 +37,7 @@
 ## Aufgabe 4 — Zustandsdiagramm
 
 | Abweichung laut Agent | Urteil | Begründung |
+| --- | --- | --- |
 | Verfallen gilt auch für "gebucht"| Berechtigt | Der Pfeil ging vom ganzen Kasten los und galt fälchlicherweise auch für gebuchte Zeitfenster. |
 | "(frei/gesperrt)" ist keine Bedingung| Berechtigt | Solche Klammern sind keine gültigen Bedingungen. |
 | Zwei Wege bei "gebucht"| Berechtigt | Es gab gleichzeitig zwei aktive Wege für eingebuchtes Zeitfenster, was das Modell unklar macht. |
@@ -49,6 +50,7 @@
 ### Was kommt mehrfach vor?
 
 | Element | Use-Case | Aktivität | Klassen | Zustand |
+| --- | --- | --- | --- | --- |
 | Lerhperson | Akteur | ausführende Person| Klasse (Lerhperson) | - |
 | Studentin | Akteur | ausführende Person | Klasse (Studierende) | - |
 | Zeitfenster | Use-Case | Objekt | Klasse (Zeitfenster) | - |
