@@ -14,16 +14,10 @@
 
 
 ## Aufgabe 2 — Aktivitätsdiagramm
+- Der Agent hat die Fragen direkt in die Raute geschreiben. Diese sollten aber außerhalb der Rauten durch Bedingungen in eckigen Klammern stehen.
+- Der Agent hat die Verzweigung grundsätzlich richtig eingefügt. Die Fragen in den Rauten habe ich entfernt und die Bedingung stattdessen in eckige Klammern an die Pfeile geschrieben.
 
-<!-- Schritt 4: Was stimmte am Diagramm des Agenten nicht, und was haben
-     Sie verbessert? -->
-
-- …
-
-**Die Änderung um die Warteliste:** …
-
-<!-- Schritt 7: Hat der Agent nur ergänzt, was verlangt war? Ist die neue
-     Verzweigung richtig eingefügt? -->
+**Die Änderung um die Warteliste:** Der Agent hat sich genau an den Auftrag gehalten und keine unnötige Dinge am restlichen Ablauf verändert. Die neue Verzweigung für die Warteliste ist korrekt eingefügt: Sobald ein Zeitfenster vergeben ist, wird gefragt ob man die Warteliste möhte. Nimmt man an, wird man eingetragen und der weg endet in einem Endknoten.
 
 ## Aufgabe 3 — Klassendiagramm
 
@@ -32,20 +26,21 @@
 
 | Verstoß | ohne Regeln | mit Regeln |
 |---|---|---|
-| künstliche Schlüssel | … | … |
-| technische statt fachlicher Datentypen | … | … |
-| Erfundenes (Attribute, Klassen, Operationen) | … | … |
-| fehlende oder abweichende Multiplizitäten | … | … |
-| Assoziation statt Komposition | … | … |
+| künstliche Schlüssel | 0 verstöße | bleibt gleich |
+| technische statt fachlicher Datentypen | 14 verstöße (kein Datentypen) | … |
+| Erfundenes (Attribute, Klassen, Operationen) | 0 verstöße | bleibt  gleich |
+| fehlende oder abweichende Multiplizitäten | 10 verstöße (an alle 5 Assoziationen)| … |
+| Assoziation statt Komposition | 1 verstoß (zwischen Sprechstunde und Zeitfenster)  | … |
 
 **Was die Regeln behoben haben und was nicht:** …
 
 ### Meine Regeln für Datenmodelle
 
-<!-- Schritt 5: knapp und eindeutig, als Liste. Der Agent liest diesen
-     Abschnitt in Schritt 6. -->
-
-- …
+- **Nur das abbilden, was im Text steht:** Nimm ausschließlich Klassen, Attribute und Beziehungen, die auch wirklich in der Beschreibung vorkommen. Erfinde keine eigenen `id`-Schlüssel oder Extra-Funktionen.
+- **Echte Datentypen nutzen:** Verwende fachliche Datentypen (wie `Kennung`, `Uhrzeit`, `Datum`, `Raum`). Ergänze zusäzlich die passenden technischer Datentypen ( wie`string`, `int`) – und lass die Datentypen nicht komplett weg.
+- **Saubere Vererbung:** Nutze den Generalisierungspfeil für Eltern- und Kindklassen und schreibe geerbte Attribute (wie Kennung oder Name) nicht noch einmal doppelt in die Unterklassen.
+- **Multiplizitäten lückenlos eintragen:** Schreibe an beide Enden jeder Linie die genauen Zahlen und Sterne aus dem Text (z. B. `1`, `0..1`, `1..*`, `*`).
+- **Komposition richtig setzen:** Verwende eine Komposition (ausgefüllte Raute), wenn ein Teil fest zu einem Ganzen gehört und beim Löschen des Ganzen ebenfalls gelöscht wird.
 
 ## Aufgabe 4 — Zustandsdiagramm
 
